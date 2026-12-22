@@ -65,7 +65,7 @@ class OpenLibrarySyncService
     {
         $response = Http::withHeaders([
                 // Ganti dengan email kamu (diminta Open Library untuk identifikasi)
-                'User-Agent' => 'PerpustakaanSync/1.0 (emailkamu@example.com)',
+                'User-Agent' => 'PerpustakaanSync/1.0 (anisa.2421500005@unuja.ac.id)',
             ])
             ->connectTimeout(5)
             ->timeout(15)
